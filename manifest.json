@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "version": "2026-11-30T13:31:57Z",
+  "version": "2026-12-07T13:14:45Z",
   "file": "library.json.gz",
-  "size": 443873,
-  "sha256": "1e02918d70dd671935d82cde0c797c56fccae0da01e07fe7392b0746a5f1a5c8",
-  "content": "ee96d3e283388b1901beeb6b9ed18acdbb0f400795f5477835f2d02599c79aee",
-  "signature": "e8NIu/m65nbSlPQuTPIgDNv4H0Fdb5NpBosVI9D23oCywdfuVyI56b1XWIPiqTyQkdFxbF3nqigv4TlUjE3EDw=="
+  "size": 443990,
+  "sha256": "d99e8f6f77b84a78dd52c32a246bca07459c2e2eac8a8fbe8d25e5925ee044cc",
+  "content": "4a1ef394994b02ef1196d247f8b99a48a13530958a1c9ec9b97f8415d6a73c2b",
+  "signature": "c3zPVu1kyM4ysv9GDABXBVu+KcQplD+nsZ6c0NOHnLkZL0Bc0DD+/S7zAHs+phW6+h8gBUnugRYK1FGI3QIJCw=="
 }
